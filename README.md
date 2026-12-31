@@ -35,6 +35,11 @@ El segundo tramo incluye los tiros de los tres goles. Los totales se calculan si
 
 River generó más antes del primer gol. En los doce minutos que van del 1-0 al 3-0, Boca sumó 0,79 de xG contra 0,12. Buena parte del xG de River llegó con el partido ya 3-0: 0,77 de 1,39, el 55 % (61 % según StatsBomb), en solo dos tiros, de Juan José López y Ramón Díaz. Por eso la paridad del total no describe cómo se definió el partido.
 
+<p>
+  <a href="resultados/redes/01_doce_minutos.png"><img src="resultados/redes/01_doce_minutos.png" alt="xG acumulado de Boca y River en 1981, con los tres goles de Boca entre los minutos 55 y 67" width="49%"></a>
+  <a href="resultados/redes/02_mapa_de_tiros.png"><img src="resultados/redes/02_mapa_de_tiros.png" alt="Mapa de los 12 tiros de Boca y los 12 de River en 1981, con el tamaño según el xG" width="49%"></a>
+</p>
+
 ## Qué tan bueno es el modelo
 
 Se compararon tres opciones con validación cruzada agrupada por partido, sobre 28.761 tiros de La Liga, Premier League y Serie A. Ganó el gradient boosting. En log loss y Brier, menos es mejor.
@@ -97,7 +102,10 @@ python src/03_validacion_cruzada.py
 python src/04_evaluar_ligue1.py
 python src/05_grafico_calibracion.py
 python src/06_superclasicos.py
+python src/07_piezas_redes.py
 ```
+
+`07_piezas_redes.py` calcula los tramos de 1981 y dibuja las dos piezas para redes. Usa fuentes que vienen con Windows (Impact, Bahnschrift y Segoe UI), así que en otro sistema hay que instalarlas o cambiarlas en el script.
 
 `04_evaluar_ligue1.py` no corre si ya existe `resultados/metricas_ligue1.csv`, para que la Ligue 1 se evalúe una sola vez. Ese archivo viene en el repo: para reproducir todo en una copia nueva hay que borrarlo antes de empezar.
 
