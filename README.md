@@ -2,7 +2,7 @@
 
 Un modelo de goles esperados (xG) entrenado con tres ligas europeas de 2015/16, probado en una cuarta y aplicado a dos Boca-River históricos: el de abril de 1981 y el de octubre de 1997.
 
-**Boca ganó los dos partidos, pero no por generar más peligro.** En 1981 las ocasiones fueron parejas; en 1997 River generó algo más.
+**Boca ganó los dos partidos, aunque en el total de cada uno el modelo le da algo más de xG a River.** En 1981 ese total engaña: hasta el 3-0 Boca había generado más (0,99 contra 0,62), y más de la mitad del xG de River llegó después. En 1997 River generó algo más.
 
 <a href="https://github.com/statsbomb/open-data"><img src="img/statsbomb-logo.png" alt="StatsBomb" width="260"></a>
 
@@ -19,8 +19,21 @@ Fuente de los datos: [StatsBomb Open Data](https://github.com/statsbomb/open-dat
 
 ![xG acumulado de Boca y River en los dos partidos](resultados/superclasicos_xg.png)
 
-- **1981, Boca 3-0:** el modelo le da una ventaja mínima a River y StatsBomb se la da a Boca, así que lo razonable es hablar de paridad. La diferencia estuvo en la definición.
+- **1981, Boca 3-0:** en el total del partido, el modelo le da una ventaja mínima a River y StatsBomb se la da a Boca, así que lo razonable es hablar de paridad. Esa paridad es solo del total: por tramos, el partido fue otro ([ver abajo](#1981-por-tramos)).
 - **1997, River 1-2:** River tiró casi el doble, pero con menos peligro por remate (0,09 de xG contra 0,15). Cerca de 0,46 de su xG llegó desde el minuto 91, ya en desventaja.
+
+### 1981 por tramos
+
+| Tramo | Boca, modelo | River, modelo | Boca, StatsBomb | River, StatsBomb |
+|---|---:|---:|---:|---:|
+| Antes del 1-0 | 0,20 | 0,51 | 0,17 | 0,45 |
+| Del 1-0 al 3-0 | 0,79 | 0,12 | 1,14 | 0,09 |
+| Después del 3-0 | 0,31 | 0,77 | 0,17 | 0,84 |
+| **Total** | **1,30** | **1,39** | **1,48** | **1,38** |
+
+El segundo tramo incluye los tiros de los tres goles. Los totales se calculan sin redondear, por lo que alguna suma puede diferir en 0,01.
+
+River generó más antes del primer gol. En los doce minutos que van del 1-0 al 3-0, Boca sumó 0,79 de xG contra 0,12. Buena parte del xG de River llegó con el partido ya 3-0: 0,77 de 1,39, el 55 % (61 % según StatsBomb), en solo dos tiros, de Juan José López y Ramón Díaz. Por eso la paridad del total no describe cómo se definió el partido.
 
 ## Qué tan bueno es el modelo
 
