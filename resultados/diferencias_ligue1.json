@@ -1,0 +1,30 @@
+{
+  "log_loss: Gradient boosting - Tasa media (entrenamiento)": {
+    "dif": -0.06241183631447933,
+    "ic95": [
+      -0.06975,
+      -0.05497
+    ]
+  },
+  "log_loss: Gradient boosting - StatsBomb xG": {
+    "dif": 0.001563624377579397,
+    "ic95": [
+      -0.00176,
+      0.005
+    ]
+  },
+  "brier: Gradient boosting - Tasa media (entrenamiento)": {
+    "dif": -0.015338230808766257,
+    "ic95": [
+      -0.0177,
+      -0.01295
+    ]
+  },
+  "brier: Gradient boosting - StatsBomb xG": {
+    "dif": 0.0009159368458038611,
+    "ic95": [
+      -0.0001,
+      0.00194
+    ]
+  }
+}

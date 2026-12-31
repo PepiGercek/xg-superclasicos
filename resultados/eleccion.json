@@ -1,0 +1,22 @@
+{
+  "modelo": "Gradient boosting",
+  "criterio": "menor log loss en CV",
+  "variables": [
+    "distancia",
+    "angulo",
+    "rivales_triangulo",
+    "arq_dist_arco",
+    "arq_dist_tiro",
+    "arq_desvio",
+    "arq_en_triangulo",
+    "cabeza",
+    "otra_parte",
+    "tiro_libre"
+  ],
+  "hiperparametros": {
+    "max_iter": 150,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 200
+  },
+  "tasa_entrenamiento": 0.09439866485866277
+}

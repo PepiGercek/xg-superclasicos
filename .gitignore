@@ -1,0 +1,7 @@
+# Datos de StatsBomb: su acuerdo de uso no permite redistribuirlos.
+# Se regeneran con los scripts de src/ (ver README).
+datos/
+resultados/superclasicos_tiros.csv
+
+.venv/
+__pycache__/
