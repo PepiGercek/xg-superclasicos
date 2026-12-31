@@ -95,3 +95,9 @@ Los resultados quedan en [`resultados/`](resultados/). Los datos descargados, la
 Los datos son propiedad de **StatsBomb** y se usan bajo su [acuerdo de uso público](https://github.com/statsbomb/open-data/blob/master/LICENSE.pdf), que no permite redistribuirlos ni explotarlos comercialmente, tampoco los análisis derivados. Quien quiera los datos debe obtenerlos del [repositorio oficial](https://github.com/statsbomb/open-data).
 
 El análisis y las conclusiones son propios y no representan la opinión de StatsBomb. El logo pertenece a StatsBomb y se usa para acreditar la fuente, como pide el acuerdo.
+
+## Licencia
+
+El código de [`src/`](src/) se distribuye bajo la [licencia MIT](LICENSE).
+
+La licencia **no** cubre los datos ni el logo de StatsBomb, ni lo que se obtuvo a partir de esos datos: el modelo entrenado, las tablas y los gráficos de `resultados/`. Para todo eso rige el [acuerdo de uso de StatsBomb](https://github.com/statsbomb/open-data/blob/master/LICENSE.pdf), que entre otras cosas prohíbe el uso comercial.
